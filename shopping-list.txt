@@ -2,3 +2,5 @@
 - Eggs
 - Butter
 - Milk
+- Apples
+- Coffee
